@@ -1,0 +1,13 @@
+*.o
+*.a
+*.exe
+
+# leif
+leif/lib
+
+# glfw
+glfw/build
+glfw/docs
+
+# libclipboard
+libclipboard/build
