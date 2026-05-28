@@ -2,12 +2,14 @@
 *.a
 *.exe
 
+build
+
 # leif
-leif/lib
+vendor/leif/lib
 
 # glfw
-glfw/build
-glfw/docs
+vendor/glfw/build
+vendor/glfw/docs
 
 # libclipboard
-libclipboard/build
+vendor/libclipboard/build
